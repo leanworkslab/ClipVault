@@ -1,0 +1,17 @@
+[Unit]
+Description=ClipVault — Secure clipboard manager
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/clipvault
+Restart=on-failure
+RestartSec=3
+
+# Security hardening
+ProtectHome=read-only
+NoNewPrivileges=true
+MemoryDenyWriteExecute=true
+
+[Install]
+WantedBy=default.target

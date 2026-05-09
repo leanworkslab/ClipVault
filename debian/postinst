@@ -1,0 +1,25 @@
+#!/bin/sh
+set -e
+chmod +x /usr/bin/clipvault
+
+# Refresh icon cache so the tray icon is visible immediately
+if [ -x /usr/bin/gtk-update-icon-cache ]; then
+    gtk-update-icon-cache -f /usr/share/icons/hicolor 2>/dev/null || true
+fi
+# Refresh desktop database
+if [ -x /usr/bin/update-desktop-database ]; then
+    update-desktop-database -q /usr/share/applications 2>/dev/null || true
+fi
+
+echo "ClipVault installed."
+echo ""
+echo "Start with:       clipvault &"
+echo "Autostart:        systemctl --user enable --now clipvault.service"
+echo ""
+echo "Shortcuts:"
+echo "  Ctrl+C            normal copy (stored in vault)"
+echo "  Ctrl+Alt+C        secure copy (30s auto-expire)"
+echo "  Super+V           open clipboard popup"
+echo "  Ctrl+Alt+P        open clipboard popup (alternative)"
+echo ""
+echo "Or click the shield icon in your system tray."

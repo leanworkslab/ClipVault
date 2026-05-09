@@ -1,0 +1,12 @@
+{
+  "max_items": 50,
+  "secure_ttl_seconds": 30,
+  "popup_shortcut": "<Super>v",
+  "popup_shortcut_alt": "<Ctrl><Alt>p",
+  "secure_copy_shortcut": "<Ctrl><Alt>c",
+  "image_max_bytes": 10485760,
+  "show_notifications": true,
+  "clear_on_lock": false,
+  "hide_on_focus_loss": true,
+  "prefer_status_icon": true
+}

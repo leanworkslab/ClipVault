@@ -1,0 +1,32 @@
+Package: clipvault
+Version: 1.0.10-1
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.10),
+ python3-gi,
+ python3-gi-cairo,
+ gir1.2-gtk-3.0,
+ gir1.2-gdk-3.0,
+ gir1.2-notify-0.7,
+ gir1.2-keybinder-3.0,
+ gir1.2-ayatanaappindicator3-0.1 | gir1.2-appindicator3-0.1,
+ python3-cryptography,
+ xdotool,
+ xclip | xsel | wl-clipboard
+Maintainer: ClipVault <clipvault@localhost>
+Description: Secure multimodal clipboard manager
+ Lightweight clipboard manager with encrypted storage for
+ text, images, passwords, and file references.
+ .
+ Ctrl+C stores items normally. Ctrl+Shift+C stores items
+ in secure mode with a 30-second auto-expiry and memory
+ locking. Super+V opens the popup to browse and paste.
+ .
+ Features:
+  - AES-256-GCM encryption at rest
+  - Secure items use mlock and auto-zeroize on expiry
+  - Supports text, images, files
+  - Near-invisible tray icon, keyboard-driven popup
+  - SQLite storage under ~/.config/clipvault/
+Homepage: https://github.com/clipvault/clipvault

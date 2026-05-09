@@ -1,0 +1,4 @@
+#!/bin/sh
+set -e
+systemctl --user stop clipvault.service 2>/dev/null || true
+systemctl --user disable clipvault.service 2>/dev/null || true

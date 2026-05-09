@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""ClipVault — Secure multimodal clipboard manager for Linux."""
+
+import sys
+import os
+
+# Add library path
+sys.path.insert(0, "/usr/lib/clipvault")
+
+from clipvault_app import main
+
+if __name__ == "__main__":
+    main()

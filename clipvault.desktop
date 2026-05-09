@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=ClipVault
+Comment=Secure multimodal clipboard manager
+Exec=clipvault --show
+Icon=clipvault
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=clipboard;copy;paste;secure;vault;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
